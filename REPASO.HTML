@@ -1,26 +1,92 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Repaso</title>
- 
-    <script src="repaso.js">    </script>
- 
+    <title>Panel de Ejercicios - Ronald Sánchez V.</title>
+    <link rel="stylesheet" href="REPASO.CSS">
+    <script src="repaso.js" defer></script>
 </head>
 <body>
-    <button onclick="mostrar(1)">Ejercicio 1</button>
-    <button onclick="mostrar(2)">Centenas</button>
-    <button onclick="mostrar(3)">Centenas Regresivo</button>
-    <button onclick="mostrar(4)">Mensaje 1</button>
-    <button onclick="mostrar(5)">Mensaje 2</button>   
-    <button onclick="mostrar(6)">Mensaje 3</button>
-    <button onclick="mostrar(7)">Mensaje 4</button> 
-    <button onclick="mostrar(8)">Tabla 3</button> 
-    <button onclick="mostrar(9)">Pares</button>
-    <button onclick="mostrar(10)">Lista</button>
-    <button onclick="mostrar(11)">Pirámide</button>
-    <button onclick="mostrar(12)">Pirámide Invertida</button>
+
+    <header>
+        <h1>Taller de Programación JavaScript</h1>
+        <p>Selecciona un ejercicio para ejecutar la lógica en la consola del navegador.</p>
+    </header>
+
+    <main class="container">
+        <section class="exercise-group">
+            <h2><i class="icon"></i> Secuencias Numéricas</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Contador Básico</h3>
+                    <p>Muestra números del 1 al 5 de forma ascendente.</p>
+                    <button class="btn" onclick="mostrar(1)">Ejecutar Ejercicio 1</button>
+                </div>
+                <div class="card">
+                    <h3>Centenas Ascendentes</h3>
+                    <p>Imprime de 1200 a 2400 saltando de 100 en 100.</p>
+                    <button class="btn" onclick="mostrar(2)">Ver Centenas</button>
+                </div>
+                <div class="card">
+                    <h3>Centenas Regresivas</h3>
+                    <p>Cuenta hacia atrás desde 1700 hasta 900.</p>
+                    <button class="btn" onclick="mostrar(3)">Ver Regresivo</button>
+                </div>
+                <div class="card">
+                    <h3>Números Pares</h3>
+                    <p>Genera la secuencia de pares hasta el número 20.</p>
+                    <button class="btn" onclick="mostrar(9)">Ver Pares</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="exercise-group">
+            <h2><i class="icon"></i> Mensajes y Tablas</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Tabla del 3</h3>
+                    <p>Genera la tabla de multiplicar completa del número 3.</p>
+                    <button class="btn btn-alt" onclick="mostrar(8)">Generar Tabla</button>
+                </div>
+                <div class="card">
+                    <h3>Mensajes Dinámicos</h3>
+                    <p>Pruebas de iteración con distintos operadores (Iteración 1 al 4).</p>
+                    <div class="btn-group">
+                        <button onclick="mostrar(4)">M1</button>
+                        <button onclick="mostrar(5)">M2</button>
+                        <button onclick="mostrar(6)">M3</button>
+                        <button onclick="mostrar(7)">M4</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="exercise-group">
+            <h2><i class="icon"></i> Estructuras Visuales</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Lista Indexada</h3>
+                    <p>Crea una lista anidada con prefijos de código "A".</p>
+                    <button class="btn btn-special" onclick="mostrar(10)">Generar Lista</button>
+                </div>
+                <div class="card">
+                    <h3>Pirámide Numérica</h3>
+                    <p>Construye un triángulo creciente basado en números.</p>
+                    <button class="btn btn-special" onclick="mostrar(11)">Ver Pirámide</button>
+                </div>
+                <div class="card">
+                    <h3>Pirámide Invertida</h3>
+                    <p>Construye un triángulo decreciente desde el número 9.</p>
+                    <button class="btn btn-special" onclick="mostrar(12)">Ver Invertida</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="help-footer">
+        <p><strong>¿Cómo ver los resultados?</strong> Presiona <code>F12</code> o clic derecho > Inspeccionar y abre la pestaña <strong>Consola</strong> para ver la salida de los ejercicios.</p>
+    </footer>
 
 </body>
 </html>

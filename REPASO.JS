@@ -1,44 +1,22 @@
 function mostrar(opcion) {
-    switch (opcion) {
-        case 1:
-            ejercicio1();
-            break;
-        case 2:
-            imprimirCentenas();
-            break;
-        case 3:
-            imprimirCentenasRegresivo();
-            break;
-        case 4:
-            mostrarMensaje1();
-            break;
-        case 5:
-            mostrarMensaje2();
-            break;
-        case 6:
-            mostrarMensaje3();
-            break;          
-        case 7:
-            mostrarMensaje4();
-            break;
-        case 8:
-            imprimirTabla3();
-            break; 
-        case 9:
-            imprimirPares();
-            break; 
-        case 10:
-            imprimirLista();
-            break;
-        case 11:
-            imprimirPiramide();
-            break; 
-        case 12:
-            piramideInvertida();
-            break;    
+    // Feedback visual en la consola para saber qué se ejecutó
+    console.clear();
+    console.log("%c--- Ejecutando Opción " + opcion + " ---", "color: blue; font-weight: bold;");
     
-        default:
-            break;
+    switch (opcion) {
+        case 1: ejercicio1(); break;
+        case 2: imprimirCentenas(); break;
+        case 3: imprimirCentenasRegresivo(); break;
+        case 4: mostrarMensaje1(); break;
+        case 5: mostrarMensaje2(); break;
+        case 6: mostrarMensaje3(); break;          
+        case 7: mostrarMensaje4(); break;
+        case 8: imprimirTabla3(); break; 
+        case 9: imprimirPares(); break; 
+        case 10: imprimirLista(); break;
+        case 11: imprimirPiramide(); break; 
+        case 12: piramideInvertida(); break;    
+        default: console.log("Opción no válida"); break;
     }
 }
 
